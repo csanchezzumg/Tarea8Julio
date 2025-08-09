@@ -1,0 +1,60 @@
+body.bg-ice {
+  background: linear-gradient(to bottom, #e0f7fa, #f0fcff);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+  color: #034f84;
+}
+
+.btn-primary {
+  background-color: #0077b6;
+  border: none;
+}
+
+.btn-outline-secondary {
+  border-color: #a0aec0;
+  color: #607d8b;
+}
+
+.btn-primary:hover {
+  background-color: #023e8a;
+}
+
+.card.card-iss {
+  border: 1px solid #bde0fe;
+  border-radius: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+.card.card-iss:hover {
+  transform: scale(1.03);
+  background-color: #edf6f9;
+}
+
+.kv {
+  background-color: #f1faff;
+  padding: 0.75rem;
+  border-radius: 0.4rem;
+}
+
+.kv .item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.kv .key {
+  font-weight: 600;
+  color: #2b6777;
+}
+
+.kv .value {
+  font-weight: 500;
+  color: #01497c;
+}
+
+.alert {
+  font-weight: 500;
+}

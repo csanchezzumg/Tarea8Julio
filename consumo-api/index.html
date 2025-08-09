@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>🧊 Monitoreo del Hielo Ártico</title>
+    <link href="public/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="public/css/style.css" rel="stylesheet" />
+</head>
+<body class="bg-ice text-dark">
+
+<div class="container py-5">
+    <h1 class="text-center mb-4 fw-bold">Extensión del Hielo Marino Ártico</h1>
+
+    <div id="status" class="alert d-none text-center"></div>
+
+    <div class="text-center mb-3">
+        <button id="btnSample" class="btn btn-primary me-2">Tomar 5 lecturas</button>
+        <button id="btnClear" class="btn btn-outline-secondary">Limpiar</button>
+    </div>
+
+    <div id="cardsRow" class="row gy-4"></div>
+</div>
+
+<footer class="text-center mt-5 mb-3 text-muted small">
+    Datos actualizados al <span id="today"></span>
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
